@@ -18,7 +18,7 @@ function PostCard({ post, isFavorite, toggleFavorite }) {
           border: 'none',
           fontSize: '1.5rem',
           cursor: 'pointer',
-          color: isFavorite ? '#ff4757' : '#ccc', // Red if favorite, gray if not
+          color: isFavorite ? '#20bd6e' : '#ccc', // Red if favorite, gray if not
           transition: 'color 0.2s ease'
         }}
         title={isFavorite ? "Remove from favorites" : "Add to favorites"}

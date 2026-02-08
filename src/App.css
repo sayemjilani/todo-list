@@ -66,9 +66,9 @@
 }
 
 .badge-pending {
-  background: rgba(239, 68, 68, 0.1);
+  background: rgba(218, 57, 57, 0.1);
   color: var(--error);
-  border: 1px solid rgba(239, 68, 68, 0.2);
+  border: 1px solid rgba(74, 239, 68, 0.2);
 }
 
 .badge-completed {
